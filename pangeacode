@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pangea Esports | Inicio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        body {
+            font-family: 'Rajdhani', sans-serif;
+            background-color: #0a0a0a;
+            color: #ffffff;
+            scroll-behavior: smooth;
+        }
+        .hero-text {
+            font-family: 'Orbitron', sans-serif;
+            text-shadow: 0 0 10px rgba(255, 0, 0, 0.7);
+        }
+        .btn-glow {
+            transition: all 0.3s ease;
+        }
+        .btn-glow:hover {
+            box-shadow: 0 0 15px rgba(255, 0, 0, 0.7);
+            transform: translateY(-3px);
+        }
+        .section-divider {
+            background: linear-gradient(90deg, rgba(255,0,0,1) 0%, rgba(0,0,0,1) 50%, rgba(255,0,0,1) 100%);
+        }
+        input, select {
+            background-color: rgba(30, 30, 30, 0.8);
+        }
+        input:focus, select:focus {
+            outline: 2px solid #ff0000;
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section with Vanta.js Globe -->
+    <header id="hero" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div id="vanta-globe" class="absolute top-0 left-0 w-full h-full z-0"></div>
+        <div class="relative z-10 text-center px-4">
+            <img src="https://huggingface.co/spaces/pangeaa/pangea-esports-galaxy-rush/resolve/main/images/logo pangea blanco.PNG" alt="Pangea Esports Logo" class="mx-auto w-80 md:w-96 mb-8">
+<h1 class="hero-text text-3xl md:text-5xl font-bold mb-4">
+                 Pangea Esports <br> 
+                <span class="text-xl md:text-3xl">Alguna vez, todos fuimos uno. </span>
+            </h1>
+            <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto">
+                Bienvenido a Pangea Esports ⚡, el primer paso hacia tu carrera profesional gamer comienza aquí.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#afiliacion" class="btn-glow bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-6 rounded-lg text-lg transition-all duration-300">
+                    Afíliate ahora
+                </a>
+                <a href="#camiseta" class="btn-glow bg-transparent border-2 border-red-600 hover:bg-red-600 text-white font-bold py-3 px-6 rounded-lg text-lg transition-all duration-300">
+                    Compra tu camiseta
+                </a>
+                <a href="#games" class="btn-glow bg-transparent border-2 border-red-600 hover:bg-red-600 text-white font-bold py-3 px-6 rounded-lg text-lg transition-all duration-300">
+                    Ver juegos competitivos
+                </a>
+                    </div>
+                </div>
+</header>
+    <!-- Games Section -->
+    <section id="games" class="py-16 px-4 md:px-8 lg:px-16 bg-gradient-to-b from-gray-900 to-black">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center hero-text">JUEGOS Y PROGRAMAS</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Valorant Card -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden border-l-4 border-red-500">
+                    <img src="https://huggingface.co/spaces/pangeaa/pangea-esports-galaxy-rush/resolve/main/images/9.jpg" alt="Valorant" class="w-full h-48 object-cover">
+<div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">VALORANT</h3>
+                        <ul class="space-y-2 text-gray-300">
+                            <li><span class="text-red-500">✓</span> Piso 1 - Roster Oficial</li>
+                            <li><span class="text-red-500">✓</span> Piso 2 - Tryouts</li>
+                            <li><span class="text-red-500">✓</span> Piso 3 - Academia</li>
+</ul>
+                    </div>
+                </div>
+
+                <!-- eFootball Card -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden border-l-4 border-red-500">
+                    <img src="https://huggingface.co/spaces/pangeaa/pangea-esports-galaxy-rush/resolve/main/images/8.jpg" alt="eFootball" class="w-full h-48 object-cover">
+<div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">eFOOTBALL</h3>
+                        <ul class="space-y-2 text-gray-300">
+                            <li><span class="text-red-500">✓</span> Piso 1 - Roster Oficial</li>
+                            <li><span class="text-red-500">✓</span> Piso 2 - Tryouts</li>
+                            <li><span class="text-red-500">✓</span> Piso 3 - Academia</li>
+</ul>
+                    </div>
+                </div>
+
+                <!-- Clash Royale Card -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden border-l-4 border-red-500">
+                    <img src="https://huggingface.co/spaces/pangeaa/pangea-esports-galaxy-rush/resolve/main/images/40f2fafa-1cf4-4ef4-836f-54b2dc6cdbf0.jpg" alt="Clash Royale" class="w-full h-48 object-cover">
+<div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">CLASH ROYALE</h3>
+                        <ul class="space-y-2 text-gray-300">
+                            <li><span class="text-red-500">✓</span> Piso 1 - Roster Oficial</li>
+                            <li><span class="text-red-500">✓</span> Piso 2 - Tryouts</li>
+                            <li><span class="text-red-500">✓</span> Piso 3 - Academia</li>
+</ul>
+                    </div>
+                </div>
+
+                <!-- Warzone Card -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden border-l-4 border-red-500">
+                        <img src="https://huggingface.co/spaces/pangeaa/pangea-esports-galaxy-rush/resolve/main/images/19.jpg" alt="Warzone" class="w-full h-48 object-cover">
+<div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">WARZONE</h3>
+                        <ul class="space-y-2 text-gray-300">
+                            <li><span class="text-red-500">✓</span> Piso 1 - Roster Oficial</li>
+                            <li><span class="text-red-500">✓</span> Piso 2 - Tryouts</li>
+                            <li><span class="text-red-500">✓</span> Piso 3 - Academia</li>
+</ul>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-6">
+                <a href="#afiliacion" class="btn-glow inline-block bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-lg text-lg transition-all duration-300">
+                    ¡Inscríbete Ahora!
+                </a>
+            </div>
+<div class="mt-12 bg-gray-900 p-8 rounded-lg border-l-4 border-red-500">
+                <h3 class="text-2xl font-bold mb-6 text-center hero-text">PANGEA ORIGINS</h3>
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <img src="http://static.photos/gaming/640x360/10" alt="Pangea Origins" class="rounded-lg border border-gray-700 w-full h-auto">
+                    </div>
+                    <div class="space-y-4">
+                        <p class="text-lg">
+                        <span class="text-red-500 font-bold">Pangea Origins</span> es nuestro programa base diseñado para jugadores cuya disciplina aún no cuenta con entrenador dentro de Pangea Esports. Es la puerta de entrada para representar al club y acceder a todas las oportunidades institucionales, sin incluir seguimiento técnico personalizado.
+                        </p>
+                        <p class="text-lg mb-4">
+                            Con Pangea Origins recibirás:
+                        </p>
+                        <ul class="space-y-2 text-gray-300">
+                            <li class="flex items-start">
+                                <span class="text-red-500 mr-2">✓</span>
+                                <span>Acceso al programa educativo interno (psicología deportiva, salud general, nutrición y manejo de redes sociales)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-red-500 mr-2">✓</span>
+                                <span>Participación en eventos y competencias institucionales</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-red-500 mr-2">✓</span>
+                                <span>Uso autorizado del branding institucional</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-red-500 mr-2">✓</span>
+                                <span>Inclusión en producciones audiovisuales</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-red-500 mr-2">✓</span>
+                                <span>Acceso al ecosistema de aliados y patrocinadores</span>
+                            </li>
+                        </ul>
+                        <p class="text-sm text-gray-400 mt-4">
+                            Nota importante: Pangea Origins no incluye entrenamiento técnico, sesiones de análisis con coach ni seguimiento deportivo personalizado.
+                        </p>
+                            <div class="text-center md:text-left mt-6">
+                            <a href="#afiliacion" class="btn-glow inline-block bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-lg text-lg transition-all duration-300">
+                                Únete a Origins - $100.000 COP/mes
+                            </a>
+                        </div>
+</div>
+                </div>
+            </div>
+</div>
+    </section>
+
+    <!-- About Section -->
+<section id="about" class="py-16 px-4 md:px-8 lg:px-16 bg-gradient-to-b from-black to-gray-900">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8 text-center hero-text">SOBRE PANGEA ESPORTS</h2>
+            <div class="bg-gray-900 bg-opacity-70 p-8 rounded-lg mb-12">
+                <p class="text-lg md:text-xl leading-relaxed mb-8">
+                    Pangea Esports es una club deportivo profesional Colombiano dedicado a la formación, representación y proyección de talentos en los deportes electrónicos. Nuestro sistema de niveles permite a cada jugador crecer competitivamente desde la base hasta el alto rendimiento, dentro de un entorno profesional, educativo y humano.
+</p>
+                <h3 class="text-2xl font-bold mb-6 text-red-500">Estructura deportiva</h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8">
+                    <div class="bg-gray-800 p-6 rounded-lg border-l-4 border-red-500">
+                        <h4 class="text-xl font-bold mb-2">Piso 3 – Academia</h4>
+                        <p class="text-gray-300">Jugadores en desarrollo.</p>
+<p class="mt-2 font-bold">$200.000 COP/mes</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg border-l-4 border-red-500">
+                        <h4 class="text-xl font-bold mb-2">Piso 2 – Tryouts</h4>
+                        <p class="text-gray-300">Jugadores en evaluación competitiva.</p>
+                        <p class="mt-2 font-bold">$150.000 COP/mes</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg border-l-4 border-red-500">
+                        <h4 class="text-xl font-bold mb-2">Piso 1 – Roster oficial</h4>
+                        <p class="text-gray-300">Jugadores activos en ligas y torneos.</p>
+                        <p class="mt-2 font-bold">$50.000 COP/mes</p>
+</div>
+                    <div class="bg-gray-800 p-6 rounded-lg border-l-4 border-red-500">
+                        <h4 class="text-xl font-bold mb-2">Pangea Origins</h4>
+                        <p class="text-gray-300">Programa base para jugadores sin entrenador asignado.</p>
+                        <p class="mt-2 font-bold">$100.000 COP/mes</p>
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                <a href="#games" class="btn-glow inline-block bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-lg text-lg transition-all duration-300">
+                    Ver Programas
+</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- T-Shirt Section -->
+    <section id="camiseta" class="py-16 px-4 md:px-8 lg:px-16 bg-gradient-to-b from-gray-900 to-black">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8 text-center hero-text">CAMISETA OFICIAL PANGEA</h2>
+            <div class="flex flex-col lg:flex-row gap-8 items-center">
+                <div class="lg:w-1/2">
+                    <div class="grid grid-cols-2 gap-4">
+                        <img src="https://huggingface.co/spaces/pangeaa/pangea-esports-galaxy-rush/resolve/main/images/11.jpg" alt="Camiseta Pangea Esports - Frontal" class="rounded-lg border border-gray-700">
+                        <img src="https://huggingface.co/spaces/pangeaa/pangea-esports-galaxy-rush/resolve/main/images/13.jpg" alt="Camiseta Pangea Esports - Trasera" class="rounded-lg border border-gray-700">
+                    </div>
+</div>
+                <div class="lg:w-1/2">
+                    <h3 class="text-2xl font-bold mb-4">Demuestra tu identidad gamer</h3>
+                    <p class="text-lg mb-6">
+                        Con la camiseta oficial de Pangea Esports. Diseño negro con detalles rojos y logos de nuestros aliados oficiales. Personalízala con tu nombre en la parte trasera.
+                    </p>
+                    <p class="text-2xl font-bold mb-6 text-red-500">$60.000 COP <span class="text-sm text-gray-400">(envío gratis a toda Colombia)</span></p>
+                    
+                    <form id="tshirt-form" class="space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="nombre" class="block mb-2">Nombre completo</label>
+                                <input type="text" id="nombre" name="nombre" required class="w-full p-3 rounded border border-gray-700">
+                            </div>
+                            <div>
+                                <label for="talla" class="block mb-2">Talla</label>
+                                <select id="talla" name="talla" required class="w-full p-3 rounded border border-gray-700">
+                                    <option value="" disabled selected>Selecciona tu talla</option>
+                                    <option value="S">S</option>
+                                    <option value="M">M</option>
+                                    <option value="L">L</option>
+                                    <option value="XL">XL</option>
+                                    <option value="XXL">XXL</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="estampado" class="block mb-2">Nombre a estampar</label>
+                            <input type="text" id="estampado" name="estampado" class="w-full p-3 rounded border border-gray-700">
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="direccion" class="block mb-2">Dirección</label>
+                                <input type="text" id="direccion" name="direccion" required class="w-full p-3 rounded border border-gray-700">
+                            </div>
+                            <div>
+                                <label for="ciudad" class="block mb-2">Ciudad</label>
+                                <input type="text" id="ciudad" name="ciudad" required class="w-full p-3 rounded border border-gray-700">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="telefono" class="block mb-2">Número de teléfono</label>
+                            <input type="tel" id="telefono" name="telefono" required class="w-full p-3 rounded border border-gray-700">
+                        </div>
+                        <div class="bg-gray-900 p-4 rounded-lg border-l-4 border-red-500 mt-4">
+                            <p class="text-sm md:text-base">
+                                <strong>Método de pago:</strong> El pago se realiza exclusivamente a la siguiente cuenta BBVA:<br>
+                                Llave: @bbva30283712361<br>
+                                Titular: Henry Santiago González Díaz.
+                            </p>
+                        </div>
+                        <p class="text-sm text-gray-400 mt-2 text-center">* No olvides enviar el comprobante de pago por WhatsApp cuando seas redirigido</p>
+                        <button type="submit" class="btn-glow w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-4 rounded-lg text-lg transition-all duration-300 mt-2">
+                            Ordenar camiseta
+                        </button>
+</form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Form Section -->
+    <section id="afiliacion" class="py-16 px-4 md:px-8 lg:px-16 bg-black">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8 text-center hero-text">Forma parte de Pangea Esports ⚡</h2>
+            <form id="membership-form" class="space-y-6 bg-gray-900 bg-opacity-70 p-8 rounded-lg">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="fullname" class="block mb-2">Nombre completo</label>
+                        <input type="text" id="fullname" name="fullname" required class="w-full p-3 rounded border border-gray-700">
+                    </div>
+                    <div>
+                        <label for="document" class="block mb-2">Documento de identidad</label>
+                        <input type="text" id="document" name="document" required class="w-full p-3 rounded border border-gray-700">
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="birthdate" class="block mb-2">Fecha de nacimiento</label>
+                        <input type="date" id="birthdate" name="birthdate" required class="w-full p-3 rounded border border-gray-700">
+                    </div>
+                    <div>
+                        <label for="email" class="block mb-2">Correo electrónico</label>
+                        <input type="email" id="email" name="email" required class="w-full p-3 rounded border border-gray-700">
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="phone" class="block mb-2">Número de teléfono</label>
+                        <input type="tel" id="phone" name="phone" required class="w-full p-3 rounded border border-gray-700">
+                    </div>
+                    <div>
+                        <label for="city" class="block mb-2">Ciudad / Dirección</label>
+                        <input type="text" id="city" name="city" required class="w-full p-3 rounded border border-gray-700">
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="game" class="block mb-2">Juego principal o disciplina</label>
+                        <select id="game" name="game" required class="w-full p-3 rounded border border-gray-700" onchange="toggleOtherGameField(this)">
+                            <option value="" disabled selected>Selecciona tu juego principal</option>
+                            <option value="VALORANT">VALORANT</option>
+                            <option value="eFOOTBALL">eFOOTBALL</option>
+                            <option value="CLASH ROYALE">CLASH ROYALE</option>
+                            <option value="WARZONE">WARZONE</option>
+                            <option value="Otro">Otro juego (especificar)</option>
+                        </select>
+                        <div id="otherGameField" class="mt-4 hidden">
+                            <label for="otherGame" class="block mb-2">Especifica el juego</label>
+                            <input type="text" id="otherGame" name="otherGame" class="w-full p-3 rounded border border-gray-700">
+                        </div>
+</div>
+                    <div>
+                        <label for="nickname" class="block mb-2">Usuario / Nickname</label>
+                        <input type="text" id="nickname" name="nickname" required class="w-full p-3 rounded border border-gray-700">
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="program" class="block mb-2">Programa o piso</label>
+                        <select id="program" name="program" required class="w-full p-3 rounded border border-gray-700">
+                            <option value="" disabled selected>Selecciona tu programa</option>
+                            <option value="Piso 1" disabled>Piso 1 – Roster oficial (Solo por ascenso)</option>
+                            <option value="Piso 2">Piso 2 – Tryouts</option>
+                            <option value="Piso 3">Piso 3 – Academia</option>
+<option value="Origins">Pangea Origins</option>
+</select>
+                    </div>
+                    <div>
+                        <label for="shirt-size" class="block mb-2">Talla de camiseta (opcional)</label>
+                        <select id="shirt-size" name="shirt-size" class="w-full p-3 rounded border border-gray-700">
+                            <option value="" selected>No deseo camiseta</option>
+                            <option value="S">S</option>
+                            <option value="M">M</option>
+                            <option value="L">L</option>
+                            <option value="XL">XL</option>
+                            <option value="XXL">XXL</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-900 p-4 rounded-lg border-l-4 border-red-500">
+                        <p class="text-sm md:text-base">
+                            <strong>Nota Importante:</strong> El Piso 1 (Roster oficial) no está disponible para selección directa. Los jugadores deben ingresar inicialmente al Piso 2 (Tryouts) y ascender basado en su desempeño competitivo.
+                            <br><br>
+                            <strong>Método de pago:</strong> El valor de afiliación se cancela según el piso o programa elegido: Piso 2 - $150.000, Piso 3 - $200.000, Origins - $100.000. Todos los pagos deben realizarse únicamente a la cuenta BBVA:<br>
+@bbva30283712361<br>
+                        Henry Santiago González Díaz.
+                    </p>
+                </div>
+                <p class="text-sm text-gray-400 mt-2 text-center">* No olvides enviar el comprobante de pago por WhatsApp cuando seas redirigido</p>
+                <button type="submit" class="btn-glow w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-4 rounded-lg text-lg transition-all duration-300 mt-2">
+                    Enviar afiliación
+                </button>
+</form>
+        </div>
+    </section>
+
+    <!-- Sponsors Section -->
+    <section id="sponsors" class="py-16 px-4 md:px-8 lg:px-16 bg-gradient-to-b from-black to-gray-900">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center hero-text">PATROCINADORES Y ALIADOS</h2>
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-12">
+                <img src="https://huggingface.co/spaces/pangeaa/pangea-esports-galaxy-rush/resolve/main/images/Heores%20Of%20Cipher%20JPG%20(1).jpg" alt="Heroes of Cipher" class="h-24 md:h-32 object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                <img src="https://huggingface.co/spaces/pangeaa/pangea-esports-galaxy-rush/resolve/main/images/logo%20clysa.png" alt="Clysa Full Style" class="h-24 md:h-32 object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                <img src="https://huggingface.co/spaces/pangeaa/pangea-esports-galaxy-rush/resolve/main/images/Captura%20de%20pantalla%202025-10-13%20202352.png" alt="Avalanche" class="h-24 md:h-32 object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                <img src="https://huggingface.co/spaces/pangeaa/pangea-esports-galaxy-rush/resolve/main/images/LOGO%20FEDECOLDE.jpg" alt="FEDECOLDE" class="h-24 md:h-32 object-contain grayscale hover:grayscale-0 transition-all duration-300">
+</div>
+            <p class="text-center mt-12 text-gray-400">
+                Gracias a nuestros aliados por hacer posible el crecimiento del ecosistema competitivo en Colombia.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <footer class="py-12 px-4 md:px-8 bg-black">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8 text-center hero-text">CONTACTO</h2>
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex flex-col items-center md:items-start gap-4">
+                    <a href="https://wa.me/573209435063" class="flex items-center gap-2 text-lg hover:text-red-500 transition-colors">
+                        <i data-feather="phone"></i> WhatsApp: +57 320 9435063
+                    </a>
+                    <a href="mailto:pangeaesportsco@gmail.com" class="flex items-center gap-2 text-lg hover:text-red-500 transition-colors">
+                        <i data-feather="mail"></i> pangeaesportsco@gmail.com
+                    </a>
+                    <a href="https://www.instagram.com/pangea_es/?hl=en" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-lg hover:text-red-500 transition-colors">
+                        <i data-feather="instagram"></i> @pangea_es
+                    </a>
+</div>
+                <img src="https://huggingface.co/spaces/pangeaa/pangea-esports-galaxy-rush/resolve/main/images/logo pangea blanco.PNG" alt="Pangea Esports Logo" class="h-32">
+<div class="text-center md:text-right">
+                    <p class="text-gray-400 text-sm">© 2025 Pangea Esports</p>
+                    <p class="text-gray-400 text-sm">Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Floating Home Button -->
+    <a href="#" class="fixed bottom-6 left-6 z-50 bg-red-600 hover:bg-red-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 hover:scale-110">
+        <i data-feather="home" class="w-6 h-6"></i>
+    </a>
+
+    <script>
+        // Initialize Vanta.js globe
+VANTA.GLOBE({
+            el: "#vanta-globe",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0xff0000,
+            backgroundColor: 0x0,
+            size: 0.8
+        });
+
+        // Initialize Feather Icons
+        feather.replace();
+        // Toggle other game field
+        function toggleOtherGameField(select) {
+            const otherGameField = document.getElementById('otherGameField');
+            if (select.value === 'Otro') {
+                otherGameField.classList.remove('hidden');
+                document.getElementById('otherGame').required = true;
+            } else {
+                otherGameField.classList.add('hidden');
+                document.getElementById('otherGame').required = false;
+            }
+        }
+
+        // Form submission handlers
+document.getElementById('tshirt-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const nombre = document.getElementById('nombre').value;
+            const telefono = document.getElementById('telefono').value;
+            const talla = document.getElementById('talla').value;
+            const estampado = document.getElementById('estampado').value || 'Ninguno';
+            const direccion = document.getElementById('direccion').value;
+            const ciudad = document.getElementById('ciudad').value;
+            
+            const whatsappUrl = `https://wa.me/573209435063?text=Hola%20Pangea%20Esports,%20acabo%20de%20ordenar%20mi%20camiseta:%0A%0ANombre:%20${encodeURIComponent(nombre)}%0ADocumento:%20${encodeURIComponent(document.getElementById('document').value)}%0ATalla:%20${encodeURIComponent(talla)}%0AEstampado:%20${encodeURIComponent(estampado)}%0ADirección:%20${encodeURIComponent(direccion)}%0ACiudad:%20${encodeURIComponent(ciudad)}%0ATeléfono:%20${encodeURIComponent(telefono)}%0A%0AHe%20realizado%20el%20pago%20de%20$60.000%20COP%20a%20la%20cuenta%20BBVA%20indicada.%0A%0ADatos%20de%20pago:%0AMétodo:%20Transferencia%20BBVA%0ATitular:%20Henry%20Santiago%20González%20Díaz%0ALlave:%20@bbva30283712361`;
+window.open(whatsappUrl, '_blank');
+        });
+        // Initialize Feather Icons again for floating button
+        feather.replace();
+
+        document.getElementById('membership-form').addEventListener('submit', function(e) {
+e.preventDefault();
+            const nombre = document.getElementById('fullname').value;
+            const documento = document.getElementById('document').value;
+            const nacimiento = document.getElementById('birthdate').value;
+            const email = document.getElementById('email').value;
+            const telefono = document.getElementById('phone').value;
+            const ciudad = document.getElementById('city').value;
+            const juegoSelect = document.getElementById('game');
+            const juego = juegoSelect.value === 'Otro' 
+                ? document.getElementById('otherGame').value 
+                : juegoSelect.value;
+const nickname = document.getElementById('nickname').value;
+            const programa = document.getElementById('program').value;
+            const talla = document.getElementById('shirt-size').value || 'No aplica';
+            
+            let valorPago = '';
+            if (programa === 'Piso 1 – Roster oficial') valorPago = 'Incentivo mensual';
+            else if (programa === 'Piso 2 – Tryouts') valorPago = '$150.000 COP/mes';
+            else if (programa === 'Piso 3 – Academia') valorPago = '$200.000 COP/mes';
+else if (programa === 'Piso 1 – Roster oficial') valorPago = 'Incentivo mensual (por ascenso)';
+            else valorPago = '$100.000 COP/mes';
+const whatsappUrl = `https://wa.me/573209435063?text=Hola%20Pangea%20Esports,%20acabo%20de%20completar%20mi%20registro%20de%20afiliación:%0A%0ANombre:%20${encodeURIComponent(nombre)}%0ADocumento:%20${encodeURIComponent(documento)}%0AFecha%20nacimiento:%20${encodeURIComponent(nacimiento)}%0ACorreo:%20${encodeURIComponent(email)}%0ATeléfono:%20${encodeURIComponent(telefono)}%0ACiudad:%20${encodeURIComponent(ciudad)}%0AJuego%20principal:%20${encodeURIComponent(juego)}%0ANickname:%20${encodeURIComponent(nickname)}%0APrograma:%20${encodeURIComponent(programa)}%0ATalla%20camiseta:%20${encodeURIComponent(talla)}%0A%0AValor%20a%20pagar:%20${encodeURIComponent(valorPago)}%0A%0ADatos%20de%20pago:%0AMétodo:%20Transferencia%20BBVA%0ATitular:%20Henry%20Santiago%20González%20Díaz%0ALlave:%20@bbva30283712361%0A%0AFavor%20confirmar%20recibo%20y%20validar%20mi%20inscripción.`;
+window.open(whatsappUrl, '_blank');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Smooth scroll to top for home button
+        document.querySelector('a[href="#"]').addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>
